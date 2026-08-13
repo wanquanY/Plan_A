@@ -1,5 +1,7 @@
 # Plan_A
 
+[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
+
 Plan_A的初心和目标是构建一个懂业务，能行动，产出质量高，能够让大家出门玩耍Agent可以在家自动办公的自动化办公文档产品。基于FastAPI的后端和VUE前端的全栈项目，提供用户认证和API服务。
 
 ## 功能特性
@@ -235,4 +237,11 @@ docker exec -it freewrite-frontend sh
 - **后端API**：http://localhost:1314/api/v1/
 - **API文档**：
   - Swagger UI: http://localhost:1314/docs
-  - ReDoc: http://localhost:1314/redoc 
+  - ReDoc: http://localhost:1314/redoc
+
+## 开源许可证
+
+本项目采用 [Apache License 2.0](LICENSE) 开源。版权与归属信息请参阅 [NOTICE](NOTICE)。
+
+Licensed under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE) for
+copyright and attribution information.
