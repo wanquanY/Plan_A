@@ -1,6 +1,6 @@
 # Plan_A
 
-[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
+[![License](https://img.shields.io/badge/License-Source%20Available-blue.svg)](LICENSE)
 
 Plan_A的初心和目标是构建一个懂业务，能行动，产出质量高，能够让大家出门玩耍Agent可以在家自动办公的自动化办公文档产品。基于FastAPI的后端和VUE前端的全栈项目，提供用户认证和API服务。
 
@@ -239,9 +239,16 @@ docker exec -it freewrite-frontend sh
   - Swagger UI: http://localhost:1314/docs
   - ReDoc: http://localhost:1314/redoc
 
-## 开源许可证
+## 许可证
 
-本项目采用 [Apache License 2.0](LICENSE) 开源。版权与归属信息请参阅 [NOTICE](NOTICE)。
+[源码可用许可证](LICENSE)仅排除 **Anthropic, PBC 及其直接或间接控制的公司**。
+其他个人和组织仍可按第 1 至 9 条使用、修改、分发及商用。使用 Claude 或接入
+Anthropic API 不会触发这项限制。此前按 Apache-2.0 授予的权利继续有效。
+第三方材料沿用各自的许可。版权与归属信息见 [NOTICE](NOTICE)。
 
-Licensed under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE) for
-copyright and attribution information.
+The [source-available license](LICENSE) excludes only **Anthropic, PBC and
+the companies it directly or indirectly controls**. Everyone else may use,
+modify and redistribute the work, including commercially, under Sections 1–9.
+Using Claude or integrating the Anthropic API does not trigger the exclusion.
+Earlier grants under Apache-2.0 remain in effect.
+Third-party materials retain their own licenses. See [NOTICE](NOTICE) for attribution.
